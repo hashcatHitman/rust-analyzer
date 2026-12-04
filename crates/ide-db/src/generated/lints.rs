@@ -8921,6 +8921,22 @@ The tracking issue for this feature is: [#130804]
         deny_since: None,
     },
     Lint {
+        label: "file_nonblocking",
+        description: r##"# `file_nonblocking`
+
+
+
+The tracking issue for this feature is: [#166775]
+
+[#166775]: https://github.com/rust-lang/rust/issues/166775
+
+------------------------
+"##,
+        default_severity: Severity::Allow,
+        warn_since: None,
+        deny_since: None,
+    },
+    Lint {
         label: "final_associated_functions",
         description: r##"# `final_associated_functions`
 
@@ -11099,6 +11115,22 @@ The tracking issue for this feature is: [#139166]
 The tracking issue for this feature is: [#101288]
 
 [#101288]: https://github.com/rust-lang/rust/issues/101288
+
+------------------------
+"##,
+        default_severity: Severity::Allow,
+        warn_since: None,
+        deny_since: None,
+    },
+    Lint {
+        label: "is_ok_err_or",
+        description: r##"# `is_ok_err_or`
+
+
+
+The tracking issue for this feature is: [#166740]
+
+[#166740]: https://github.com/rust-lang/rust/issues/166740
 
 ------------------------
 "##,
@@ -13336,6 +13368,22 @@ The tracking issue for this feature is: [#69780]
 The tracking issue for this feature is: [#143674]
 
 [#143674]: https://github.com/rust-lang/rust/issues/143674
+
+------------------------
+"##,
+        default_severity: Severity::Allow,
+        warn_since: None,
+        deny_since: None,
+    },
+    Lint {
+        label: "open_options_nofollow",
+        description: r##"# `open_options_nofollow`
+
+
+
+The tracking issue for this feature is: [#166352]
+
+[#166352]: https://github.com/rust-lang/rust/issues/166352
 
 ------------------------
 "##,
